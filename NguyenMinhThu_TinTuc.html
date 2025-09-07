@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <base href="https://nht16022003.github.io/ShopHoa/">
+    <title>Document</title>
+    <link href="CodeNhom08/CSS_Nhom/NguyenHoangTuan.css" rel="stylesheet">
+    <link href="CodeNhom08/CSS_Nhom/NguyenMinhThu_TinTuc.css" rel="stylesheet">
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+      <header class="header">
+        <div class="main-header">
+            <div class="container">
+                <div class="box-header">
+                    <div class="row align-items-center">
+                        <div class="col-12 col-lg-3 col-md-12 header-logo">
+                            <div class="text-white">
+                                Hoa Xinh Quả Ngọt
+                                <p style="font-size: medium; color:paleturquoise">De belles fleurs et des fruits sucrés</p>
+                            </div>
+                        </div>
+                        <div class="col-12 col-md-12 col-lg-4 header-mid">
+                            <div class="Search_Box">
+                                <input id="searchInput" type="search" placeholder="Nhập tìm sản phẩm">
+                                <i class="fa-solid fa-magnifying-glass" style="background-color: white; width: 30px; padding: 9px; height: 41px;"></i>
+                            </div>
+                        </div>
+                        <div class="col-12 col-lg-5 col-md-12 header-right">
+                           <div class="header-right-item">
+                               <div>
+                                 <i style="background-color: #957dad; color: white; font-size: x-large;" class="fa-solid fa-phone-volume">
+                                </i>
+                               </div>
+                                <div class="info">
+                                    <p>Gọi mua sản phẩm</p>
+                                    <p>0384123123</p>
+                                </div>
+                           </div>
+
+                           <div class="header-right-item">
+                                <div>
+                                    <i style="background-color: #957dad; color: white; font-size: x-large;" class="fa-solid fa-user"></i>
+                                </div>
+                                 <div class="info2">
+                                    <ul class="right-item-1-menu">
+                                        <li>
+                                            <a style="font-size: small;" href="#">Thông Tin Cá Nhân</a>
+                                            <ul class="item-1-submenu">
+                                                <li>
+                                                    <a href="#">Đăng nhập</a>
+                                                </li>
+                                                <li>
+                                                    <a href="#">Đăng ký</a>
+                                                </li>
+                                            </ul>
+                                        </li>
+                                    </ul>
+                                </div>
+                           </div>
+                           
+                            <button class="cart-icon" onclick="openCart()">
+                                  🛒 Giỏ Hàng
+                                  <span class="cart-badge" id="cartBadge" style="display: none;">0</span>
+                                </button>
+                           </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <div class="header-menu">
+                <div class="container">
+                    <div class="menu">
+                        <ul id="nav" class="nav d-flex justify-content-between">
+                           <li class="nav-item"><a href="index.html" target="_self" class="nav-link">Trang chủ</a></li>                       
+                            <li class="nav-item"><a href="NguyenDinhTrung_BoHoaTuoi.html" target="_self" class="nav-link">Bó Hoa Tươi</a></li>
+                            <li class="nav-item"><a href="NguyenDinhTrung_KeHoaChucMung.html" target="_self" class="nav-link">Kệ Hoa chúc mừng</a></li>
+                            <li class="nav-item"><a href="NguyenDinhTrung_GioHoaChucMung.html" target="_self" class="nav-link">Giỏ hoa tươi</a></li>
+                            <li class="nav-item"><a href="NguyenXuanSon_HoaCuoi.html" target="_self" class="nav-link">Hoa cưới</a></li>
+                            <li class="nav-item"><a href="NguyenXuanSon_HoaSap.html" target="_self" class="nav-link">Hoa sáp</a></li>
+                            <li class="nav-item"><a href="NguyenHoangTuan_TraiCay.html" target="_self" class="nav-link">Trái cây</a></li>
+                            <li class="nav-item"><a href="NguyenMinhThu_TinTuc.html" target="_self" class="nav-link">Tin tức</a></li>
+                            <li class="nav-item"><a href="NguyenMinhThu_LienHe.html" target="_self" class="nav-link">Liên hệ</a></li>
+                        </ul>
+                    </div>
+                </div>
+    </div>
+    <div class="container mt-4">
+        <div class="row">
+            <div class="col-md-6">
+                <h2>Tin tức</h2>
+                <div class="card">
+                    <img src="Images/hoahoa.jpg" class="card-img-top img-fluid w-100" alt="Bó hoa">
+                    <div class="card-body bg-pink-gradient">
+                        <h2><a href="#" class="news-link" data-id="1">Tặng Hoa Cho Mẹ Nhân Dịp 20/10: Món Quà Ý Nghĩa Và Tinh Tế</a></h2>
+                        <p>Hoa tươi là món quà thể hiện tình cảm, sự quan tâm dành cho người nhận...</p>
+                        <p class="text-muted">Ngày đăng: 13/11/2024</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3 related-news">
+                <h2>Tin liên quan</h2>
+                <!-- Tin liên quan không thay đổi -->
+            </div>
+
+            <div class="col-md-3">
+                <div class="category-list">
+                    <h4>Danh mục tin tức</h4>
+                    <ul>
+                        <li><a href="#">Trang chủ</a></li>
+                        <li><a href="#">Tất cả sản phẩm</a></li>
+                        <li><a href="#">Bó hoa tươi</a></li>
+                        <li><a href="#">Kệ hoa chúc mừng</a></li>
+                        <li><a href="#">Ý nghĩa từng loài hoa</a></li>
+                        <li><a href="#">Hoa sinh nhật</a></li>
+                        <li><a href="#">Hoa cưới</a></li>
+                        <li><a href="#">Hoa sáp</a></li>
+                        <li><a href="#">Tin tức</a></li>
+                        <li><a href="lienhe.html" class="news-link news-card" data-id="5">Liên hệ</a></li>
+                    </ul>
+                </div>
+
+                <div class="category-list mt-4">
+                    <h4>Tin tức nổi bật</h4>
+                    <ul>
+                        <li>
+                            <a href="#" class="news-link" data-id="1">
+                                <div class="card mb-1 bg-pink-gradient news-card" data-id="1">
+                                    <div class="row g-0">
+                                        <div class="col-md-4">
+                                            <img src="Images/hoahoa.jpg" class="img-fluid rounded-start" alt="Bó hoa">
+                                        </div>
+                                        <div class="col-md-8">
+                                            <div class="card-body">
+                                                <h5 class="card-title">Tặng Hoa Cho Mẹ Nhân Dịp 20/10</h5>
+                                                <p class="card-text"><small class="text-muted">13/11/2024</small></p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="news-link" data-id="2">
+                                <div class="card mb-1 bg-pink-gradient news-card" data-id="2">
+                                    <div class="row g-0">
+                                        <div class="col-md-4">
+                                            <img src="Images/hoahoe.jpg" class="img-fluid rounded-start" alt="Bó hoa sinh nhật">
+                                        </div>
+                                        <div class="col-md-8">
+                                            <div class="card-body">
+                                                <h5 class="card-title">Hoa Tươi Tặng Sinh Nhật</h5>
+                                                <p class="card-text"><small class="text-muted">27/07/2024</small></p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="news-link" data-id="3">
+                                <div class="card mb-1 bg-pink-gradient news-card" data-id="3">
+                                    <div class="row g-0">
+                                        <div class="col-md-4">
+                                            <img src="Images/hoatulip.jpg" class="img-fluid rounded-start" alt="Bó hoa tulip">
+                                        </div>
+                                        <div class="col-md-8">
+                                            <div class="card-body">
+                                                <h5 class="card-title">Bó Hoa Tulips Đẹp</h5>
+                                                <p class="card-text"><small class="text-muted">13/11/2024</small></p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="news-link" data-id="4">
+                                <div class="card mb-1 bg-pink-gradient news-card" data-id="4">
+                                    <div class="row g-0">
+                                        <div class="col-md-4">
+                                            <img src="Images/hoamix.jpg" class="img-fluid rounded-start" alt="Bó hoa mix">
+                                        </div>
+                                        <div class="col-md-8">
+                                            <div class="card-body">
+                                                <h5 class="card-title">Bảo Quản Hoa Tươi Lâu</h5>
+                                                <p class="card-text"><small class="text-muted">24/09/2024</small></p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+      <footer>
+  <div class="container">
+    <div class="row">
+      <!-- Cột 1: Thông tin -->
+      <div class="col-md-3">
+        <div class="logo mb-2">🌸 HOA XINH QUẢ NGỌT</div>
+        <p><strong>De belle fleurs et des fruits sucrés</strong></p>
+        <p><strong>Địa chỉ:</strong> 142 Lê Trọng Tấn, Quận Tân Phú (Online)</p>
+        <p><strong>Điện thoại:</strong> 08627713456</p>
+        <p><strong>Email:</strong> Hoaxinhquangot@gmail.com</p>
+      </div>
+
+      <!-- Cột 2: Menu -->
+      <div class="col-md-3">
+        <h5>Menu</h5>
+        <ul>
+         <li class="nav-item"><a href="index.html" target="_self" class="nav-link">Trang chủ</a></li>                       
+                            <li class="nav-item"><a href="NguyenDinhTrung_BoHoaTuoi.html" target="_self" class="nav-link">Bó Hoa Tươi</a></li>
+                            <li class="nav-item"><a href="NguyenDinhTrung_KeHoaChucMung.html" target="_self" class="nav-link">Kệ Hoa chúc mừng</a></li>
+                            <li class="nav-item"><a href="NguyenDinhTrung_GioHoaChucMung.html" target="_self" class="nav-link">Giỏ hoa tươi</a></li>
+                            <li class="nav-item"><a href="NguyenXuanSon_HoaCuoi.html" target="_self" class="nav-link">Hoa cưới</a></li>
+                            <li class="nav-item"><a href="NguyenXuanSon_HoaSap.html" target="_self" class="nav-link">Hoa sáp</a></li>
+                            <li class="nav-item"><a href="NguyenHoangTuan_TraiCay.html" target="_self" class="nav-link">Trái cây</a></li>
+                            <li class="nav-item"><a href="NguyenMinhThu_TinTuc.html" target="_self" class="nav-link">Tin tức</a></li>
+                            <li class="nav-item"><a href="NguyenMinhThu_LienHe.html" target="_self" class="nav-link">Liên hệ</a></li>
+        </ul>
+      </div>
+
+      <!-- Cột 3: Chính sách -->
+      <div class="col-md-3">
+        <h5>Chính Sách</h5>
+        <ul>
+          <li><a href="#">Hình Thức Thanh Toán</a></li>
+          <li><a href="#">Chính sách giao hàng</a></li>
+          <li><a href="#">Chính sách bảo mật thông tin</a></li>
+          <li><a href="#">Chính sách bảo hành</a></li>
+          <li><a href="#">Điều khoản sử dụng</a></li>
+        </ul>
+      </div>
+
+      
+    </div>
+  </div>
+</footer>
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="CodeNhom08/JS_Nhom/NguyenMinhThu_TinTuc.js"></script>
+</body>
+</html>

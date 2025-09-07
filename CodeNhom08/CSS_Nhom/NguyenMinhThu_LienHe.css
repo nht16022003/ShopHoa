@@ -1,0 +1,40 @@
+.bg-pink-gradient {
+            background: linear-gradient(135deg, #D291BC, #E0BBE4);
+        }
+        .text-pink {
+            color: #D291BC;
+        }
+        .btn-pink {
+            background: linear-gradient(135deg, #D291BC, #E0BBE4);
+            border: none;
+        }
+        .btn-pink:hover {
+            background: linear-gradient(135deg, #E0BBE4, #FFDFD3);
+            transform: translateY(-2px);
+        }
+        .border-pink {
+            border-color: #D291BC !important;
+        }
+        .shadow-pink {
+            box-shadow: 0 4px 20px rgba(210, 145, 188, 0.25);
+        }
+        .form-control:focus {
+            border-color: #D291BC;
+            box-shadow: 0 0 0 0.2rem rgba(210, 145, 188, 0.25);
+        }
+        .map-bg {
+            background: linear-gradient(45deg, #FFDFD3, #E0BBE4);
+            min-height: 500px;
+        }
+        .bg-light-pink {
+            background-color: #FFDFD3;
+        }
+        .footer-gradient {
+            background: linear-gradient(135deg, #D291BC, #E0BBE4);
+        }
+        .cart-icon{
+            background-color: #d3cadc;
+            border:solid 1px #957dad;
+            border-radius: 10%;
+        }
+        
